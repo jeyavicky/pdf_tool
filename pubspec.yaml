@@ -1,6 +1,6 @@
 name: pdf_tool_app
 description: A full-featured PDF manipulation application.
-version: 1.0.0+1
+version: 1.0.0+2
 publish_to: 'none'
 
 environment:
