@@ -117,3 +117,18 @@ class ConvertService {
     return n.contains('.') ? n.substring(0, n.lastIndexOf('.')) : n;
   }
 }
+class SelfHostedConvertService {
+  final String baseUrl; // e.g. http://<your-vm-ip>:8080
+  SelfHostedConvertService(this.baseUrl);
+
+  Future<String> convert(String filePath, String endpointPath, FileService fs, String outExt) async {
+    final req = http.MultipartRequest('POST', Uri.parse('$baseUrl$endpointPath'));
+    req.files.add(await http.MultipartFile.fromPath('fileInput', filePath));
+    final r = await http.Response.fromStream(await req.send());
+    if (r.statusCode != 200) {
+      throw Exception('Convert failed (${r.statusCode}): ${r.body}');
+    }
+    final base = filePath.split('/').last.split('.').first;
+    return fs.saveOutput(r.bodyBytes.toList(), '${base}_converted$outExt');
+  }
+}
