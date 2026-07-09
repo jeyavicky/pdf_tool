@@ -54,7 +54,7 @@ class _ConvertState extends ConsumerState<ConvertScreen> {
           _DirectionToggle(mode: _mode, onChanged: (m) => setState(() { _mode = m; _inputPath = null; _outputPath = null; })),
           const SizedBox(height: 14),
           Container(padding: const EdgeInsets.all(12), decoration: BoxDecoration(color: AppTheme.primaryLight, borderRadius: BorderRadius.circular(10)),
-            child: Row(children: const [Icon(Icons.cloud_outlined, color: AppTheme.primary, size: 16), SizedBox(width: 8), Expanded(child: Text('Uses iLovePDF API (250 free/month). Internet required.', style: TextStyle(fontSize: 12, color: AppTheme.primary)))])),
+            child: Row(children: const [Icon(Icons.cloud_outlined, color: AppTheme.primary, size: 16), SizedBox(width: 8), Expanded(child: Text('Uses CloudConvert API. Internet required.', style: TextStyle(fontSize: 12, color: AppTheme.primary)))])),
           const SizedBox(height: 14),
           if (_outputPath != null)
             OutputActionBar(outputPath: _outputPath!, onShare: () => fs.shareFile(_outputPath!), onOpen: () => fs.openFile(_outputPath!), onProcessAnother: () => setState(() { _outputPath = null; _inputPath = null; }))
