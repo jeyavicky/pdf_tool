@@ -1,0 +1,69 @@
+{
+  "project_info": {
+    "project_number": "76750369138",
+    "firebase_url": "https://chatapp-d4207-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "chatapp-d4207",
+    "storage_bucket": "chatapp-d4207.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:76750369138:android:eb800185c676c4032e6deb",
+        "android_client_info": {
+          "package_name": "com.example.chat_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "76750369138-2d2928ni10i94c05k8ta8o22lke9v6e1.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAorYT0-3CG-R5ciVvyN97_cq2CVl7vOoA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "76750369138-2d2928ni10i94c05k8ta8o22lke9v6e1.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:76750369138:android:e5f54c2abc3444642e6deb",
+        "android_client_info": {
+          "package_name": "com.example.pdf_tool_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "76750369138-2d2928ni10i94c05k8ta8o22lke9v6e1.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAorYT0-3CG-R5ciVvyN97_cq2CVl7vOoA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "76750369138-2d2928ni10i94c05k8ta8o22lke9v6e1.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

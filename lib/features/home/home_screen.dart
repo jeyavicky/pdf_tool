@@ -1,6 +1,8 @@
 // lib/features/home/home_screen.dart
 import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../shared/theme/app_theme.dart';
+import '../auth/providers/auth_provider.dart';
 import '../merge/merge_screen.dart';
 import '../split/split_screen.dart';
 import '../compress/compress_screen.dart';
@@ -19,6 +21,16 @@ class HomeScreen extends StatelessWidget {
         SliverAppBar(
           expandedHeight: 110, pinned: true,
           backgroundColor: Colors.white, elevation: 0,
+          actions: [
+            Consumer(
+              builder: (context, ref, child) {
+                return IconButton(
+                  icon: const Icon(Icons.logout, color: AppTheme.textSecondary),
+                  onPressed: () => ref.read(authServiceProvider).signOut(),
+                );
+              },
+            ),
+          ],
           flexibleSpace: FlexibleSpaceBar(
             titlePadding: const EdgeInsets.fromLTRB(20, 0, 20, 14),
             title: const Column(
